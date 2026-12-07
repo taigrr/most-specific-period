@@ -3,7 +3,7 @@ module github.com/taigrr/most-specific-period
 go 1.27
 
 require (
-	github.com/charmbracelet/fang v1.0.0
+	github.com/charmbracelet/fang v1.0.1
 	github.com/spf13/cobra v1.10.2
 )
 
