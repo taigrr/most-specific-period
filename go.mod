@@ -2,7 +2,7 @@ module github.com/taigrr/most-specific-period
 
 go 1.27
 
-toolchain go1.27.3
+toolchain go1.27.5
 
 require (
 	github.com/charmbracelet/fang v1.0.0
